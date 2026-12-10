@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Slot Timetable</title>
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'timetable/style.css' %}">
+</head>
+
+<body>
+
+    <h1>COLLEGE SLOT TIMETABLE</h1>
+
+    <h3>Department: Computer Science Engineering</h3>
+
+    <table>
+
+        <tr>
+            <th>Day</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 1:00</th>
+            <th>1:00 - 2:00</th>
+            <th>2:00 - 3:00</th>
+            <th>3:00 - 4:00</th>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td>Python</td>
+            <td>Maths</td>
+            <td>English</td>
+            <td>Digital Electronics</td>
+            <td rowspan="5">LUNCH</td>
+            <td>Web Development</td>
+            <td>Lab</td>
+        </tr>
+
+        <tr>
+            <td>Tuesday</td>
+            <td>Maths</td>
+            <td>Python</td>
+            <td>Computer Architecture</td>
+            <td>English</td>
+            <td>Lab</td>
+            <td>Lab</td>
+        </tr>
+
+        <tr>
+            <td>Wednesday</td>
+            <td>Digital Electronics</td>
+            <td>Maths</td>
+            <td>Python</td>
+            <td>Web Development</td>
+            <td>English</td>
+            <td>Library</td>
+        </tr>
+
+        <tr>
+            <td>Thursday</td>
+            <td>Python</td>
+            <td>English</td>
+            <td>Maths</td>
+            <td>Computer Architecture</td>
+            <td>Web Development</td>
+            <td>Lab</td>
+        </tr>
+
+        <tr>
+            <td>Friday</td>
+            <td>Maths</td>
+            <td>Digital Electronics</td>
+            <td>English</td>
+            <td>Python</td>
+            <td>Web Development</td>
+            <td>Sports</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
